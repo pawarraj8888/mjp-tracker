@@ -1,24 +1,24 @@
 {
- "age_minutes": 35693,
+ "age_minutes": 35941,
  "cadence_minutes": 15,
- "generated": "2026-12-23T03:06:19+05:30",
- "last_attempt": "2026-12-23T03:06:19+05:30",
- "last_material_change": "2026-12-23T03:06:19+05:30",
+ "generated": "2026-12-23T07:14:09+05:30",
+ "last_attempt": "2026-12-23T07:14:09+05:30",
+ "last_material_change": "2026-12-23T07:14:09+05:30",
  "last_source_collection": "2026-11-28T08:12:28+05:30",
  "last_source_collection_label": "28 Nov 2026, 08:12 IST",
- "last_successful_collection": "2026-12-23T03:06:19+05:30",
+ "last_successful_collection": "2026-12-23T07:14:09+05:30",
  "next_scheduled_run": "2026-11-28T08:27:28+05:30",
  "overall_status": "stale",
  "sources": [
   {
    "errors": 0,
-   "last_run": "2026-12-23T03:06:19+05:30",
-   "last_run_label": "23 Dec 2026, 03:06 IST",
-   "new": 5441,
+   "last_run": "2026-12-23T07:14:09+05:30",
+   "last_run_label": "23 Dec 2026, 07:14 IST",
+   "new": 5444,
    "note": "tenders=6308 awards=100 retenders=0",
    "portal": "mahatenders",
    "status": "ok",
-   "updated": 867
+   "updated": 864
   }
  ]
 }
