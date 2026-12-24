@@ -3,25 +3,25 @@
  "delivered": [],
  "pending": [
   {
-   "attempts": 435,
+   "attempts": 436,
    "event_key": "backfill_digest",
    "kind": "alert",
    "reason": "SMTP not configured (SMTP_USER/SMTP_PASS unset)",
    "recipient": "pawarraj8888@gmail.com",
-   "updated_at": "2026-12-24T06:28:59+05:30"
+   "updated_at": "2026-12-24T12:28:45+05:30"
   },
   {
-   "attempts": 435,
+   "attempts": 436,
    "event_key": "backfill_digest",
    "kind": "alert",
    "reason": "SMTP not configured (SMTP_USER/SMTP_PASS unset)",
    "recipient": "sppawar.sachin7777@gmail.com",
-   "updated_at": "2026-12-24T06:28:59+05:30"
+   "updated_at": "2026-12-24T12:28:45+05:30"
   }
  ],
  "recipients": [
   "pawarraj8888@gmail.com",
   "sppawar.sachin7777@gmail.com"
  ],
- "updated_at": "2026-12-24T06:28:59+05:30"
+ "updated_at": "2026-12-24T12:28:45+05:30"
 }
